@@ -1,143 +1,210 @@
-👋 Hi, I'm Salahudeen Sailas 🇱🇰
 
-💻 Full Stack Developer | BSc (Hons) Computer Science with Applied Artificial Intelligence Undergraduate
+<!-- ===================================================== -->
+<!--                 SALAHUDEEN SAILAS                     -->
+<!-- ===================================================== -->
 
-🚀 Passionate about building modern web applications, developing software solutions, and exploring the world of Artificial Intelligence.
+<div align="center">
 
-I'm a developer from Sri Lanka who enjoys transforming ideas into real-world applications. I love working across frontend development, backend engineering, database management, and modern software technologies.
+# 👋 Hi, I'm Salahudeen Sailas 🇱🇰
 
-I'm continuously learning, experimenting with new technologies, and improving my problem-solving skills to become a better software engineer.
+### 💻 Full Stack Developer | Computer Science Undergraduate
+
+**BSc (Hons) Computer Science with Applied Artificial Intelligence**
+
+Building modern applications | Exploring AI | Solving problems
+
+[![GitHub](https://img.shields.io/badge/GitHub-SAILAAS-181717?style=for-the-badge&logo=github)](https://github.com/SAILAAS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/salahudeen-sailas-523a982ab)
+
+</div>
 
 ---
 
-🎓 Education & Qualifications
+## 👨‍💻 About Me
 
-🎓 BSc (Hons) Computer Science with Applied Artificial Intelligence
+I'm **Salahudeen Sailas**, a passionate developer from Sri Lanka 🇱🇰.
+
+I enjoy designing, developing and building modern web applications and software solutions. I have an interest in Full Stack Development, Artificial Intelligence, software engineering and problem solving.
+
+- 🎓 Currently pursuing BSc (Hons) Computer Science with Applied AI at NIBM.
+- 💻 Interested in Full Stack Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌱 Continuously learning new technologies.
+- 🚀 Building real-world software projects.
+- 🎯 My goal is to become a skilled Software Engineer and AI Developer.
+
+---
+
+## 🎓 Education & Qualifications
+
+### 🎓 Higher Education
+
+**BSc (Hons) Computer Science with Applied Artificial Intelligence**
+
 NIBM – The City University
-📖 Currently Undergraduate
 
-🏅 NVQ Level 4 – Computer Hardware and Network Technician
+<sub>Currently Undergraduate</sub>
+
+### 🏅 Professional Qualifications
+
+**NVQ Level 4 – Computer Hardware and Network Technician**
+
 Sri Lanka German Training Institute (SLGTI)
-✅ Completed
 
-🏅 NVQ Level 4 – Information and Communication Technology Technician
+<sub>Completed</sub>
+
+**NVQ Level 4 – Information and Communication Technology Technician**
+
 Sri Lanka German Training Institute (SLGTI)
-✅ Completed
+
+<sub>Completed</sub>
 
 ---
 
-💻 Technical Skills & Technologies
+## 🛠️ Technical Skills
 
-🌐 Frontend Development
+### 🌐 Frontend Development
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-"Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-"Angular" (https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-"Bootstrap" (https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-"Tailwind CSS" (https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,bootstrap,tailwind" />
+</p>
 
-⚙️ Backend Development
+### ⚙️ Backend Development & Programming
 
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-"CSharp" (https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-".NET" (https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,cs,dotnet,python,java" />
+</p>
 
-🗄️ Database & ORM
+### 🗄️ Database & ORM
 
-"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-"Microsoft SQL Server" (https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-"Supabase" (https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-"Prisma" (https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma" />
+</p>
 
-🛠️ Tools & Platforms
+### 🔧 Development Tools
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-"Visual Studio" (https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-"Vercel" (https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vercel" />
+</p>
 
 ---
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-🛒 SS Super Mart
+### 🛒 SS Super Mart
 
-An online grocery shopping platform designed to provide a convenient shopping experience with product management, customer accounts, ordering, and administration features.
+An online grocery shopping platform designed to make shopping easier and more convenient.
 
-Technologies: Next.js, TypeScript, PostgreSQL, Prisma, Supabase, Expo.
+**Features:**
+- Online product browsing and shopping.
+- Customer registration and authentication.
+- Shopping cart and order management.
+- Admin dashboard and product management.
+- Mobile application development.
 
-🌐 Website: https://sssupermart.ssdevix.com/
+**Technologies:**
 
-🌴 East Sri Lanka Tourism
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase` `Expo`
 
-A tourism and travel platform concept focused on showcasing destinations and tourism experiences across Sri Lanka's Eastern Province.
-
-Technologies: Next.js, TypeScript, React, Web Development.
-
-🔗 Explore my GitHub repositories for more projects.
-
----
-
-🌱 Currently Learning
-
-- Artificial Intelligence and Machine Learning
-- Python Programming
-- Advanced Full Stack Development
-- Software Engineering Principles
-- Data Structures and Algorithms
-- Modern Web Application Development
-- Problem Solving and Software Architecture
+🌐 **Live Website:** [SS Super Mart](https://sssupermart.ssdevix.com/)
 
 ---
 
-🌐 Connect With Me
+### 🌴 East Sri Lanka Tourism
 
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/SAILAAS)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/salahudeen-sailas-523a982ab)
-""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://instagram.com/sailas_rocky)
-""X" (https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)" (https://x.com/Sailas_rocky_)
+A tourism and travel platform concept focused on promoting destinations and tourism experiences across Sri Lanka's Eastern Province.
 
----
+**Technologies:**
 
-📊 GitHub Statistics
+`Next.js` `TypeScript` `React` `Web Development`
 
-https://github-readme-stats.vercel.app/api?username=SAILAAS&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true
-
-https://github-readme-streak-stats.herokuapp.com/?user=SAILAAS&theme=tokyonight&hide_border=true
-
-https://github-readme-stats.vercel.app/api/top-langs/?username=SAILAAS&theme=tokyonight&hide_border=true&layout=compact
+🔗 **GitHub:** [Explore my repositories](https://github.com/SAILAAS?tab=repositories)
 
 ---
 
-🏆 GitHub Achievements
+## 🌱 Currently Learning
 
-https://github-profile-trophy.vercel.app/?username=SAILAAS&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4
-
----
-
-📈 Contribution Activity
-
-""Sailas's GitHub Activity Graph" (https://github-readme-activity-graph.vercel.app/graph?username=SAILAAS&theme=tokyo-night&hide_border=true)" (https://github.com/SAILAAS)
-
----
-
-💡 Developer Quote
-
-https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight
+- 🤖 Artificial Intelligence and Machine Learning
+- 🐍 Python Programming
+- 💻 Advanced Full Stack Development
+- 🧠 Data Structures and Algorithms
+- ⚙️ Software Engineering
+- 🌐 Modern Web Technologies
+- 🚀 Application Development
 
 ---
 
-✨ My Goal
+## 🌐 Connect With Me
 
-"To continuously learn, build meaningful software, explore Artificial Intelligence, and create technology that makes a positive difference in people's lives."
+<p align="center">
+<a href="https://github.com/SAILAAS">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/salahudeen-sailas-523a982ab">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://instagram.com/sailas_rocky">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://x.com/Sailas_rocky_">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white" />
+</a>
+</p>
 
-⭐ Thanks for visiting my GitHub profile!
+---
 
-Let's connect, collaborate, and build something amazing together! 🚀
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SAILAAS&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SAILAAS&theme=tokyonight&hide_border=true" />
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAILAAS&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SAILAAS&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SAILAAS&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 💡 Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ My Mission
+
+*"Keep learning, keep building, and use technology to make a positive difference in the world."*
+
+### 🚀 Let's Connect and Build Something Amazing!
+
+⭐ Thank you for visiting my GitHub profile!
+
+</div>
